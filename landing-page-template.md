@@ -3,15 +3,13 @@ title: titre du guide
 description: description du guide
 source-git-commit: b5e64512956f0a7f33c2021bc431d69239f2a088
 workflow-type: tm+mt
-source-wordcount: '34'
-ht-degree: 8%
-
+source-wordcount: '36'
+ht-degree: 88%
 ---
 
+# Vue d’ensemble {#overview}
 
-# Présentation {#overview}
-
-Présentation de la phrase 1 à 2 du produit sur lequel se concentre ce guide d’utilisation. Ce guide de l’utilisateur contient des vidéos et des tutoriels sur les nombreuses fonctionnalités de *xyz*.
+Vue d’ensemble succincte du produit sur lequel se concentre ce guide d’utilisation. Ce guide d’utilisation contient des vidéos et des tutoriels sur les nombreuses fonctionnalités de *xyz*.
 
 ## Nouveautés
 
